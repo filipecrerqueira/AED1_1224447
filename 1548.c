@@ -6,7 +6,7 @@ Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1548
 Data        : 08/12/2026
 Objetivo    : Implementar o quicksort para ordenação
-Dificuldade : Medio
+Dificuldade : Dificil
 Uso de IA   : Ajuda para entender o que tinha q ser ordenado 
 -------------------------------------------------------------------------- */
 
